@@ -1,0 +1,28 @@
+# RPG Maker MZ
+save/
+*.bak
+Thumbs.db
+.DS_Store
+
+# Server (separate repo)
+mmo-server/
+
+# Node / Build
+node_modules/
+dist/
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+*.log
+*.tmp
+
+# Large binary assets (optional - uncomment if needed)
+# movies/
+# *.webm
+# *.mp4
